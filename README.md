@@ -16,7 +16,6 @@ Forest. Random Forest model performed best among all, having the R²
 score of 0.9487, MAE of 24.22, and RMSE of 40.26 on the test
 dataset.
 
-## Dataset
 
 ## Dataset
 
